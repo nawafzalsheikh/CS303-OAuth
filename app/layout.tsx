@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "OAuth App",
-  description: "CS391 OAuth assignment",
+  description: "CS303 OAuth assignment",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
